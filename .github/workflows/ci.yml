@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # renovate: datasource=npm depName=renovate
-      RENOVATE_VERSION: 45.3.2
+      RENOVATE_VERSION: 45.15.3
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
